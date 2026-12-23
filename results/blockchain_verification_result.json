@@ -1,0 +1,22 @@
+{
+  "record_id": "FLOOD-TEST-000001",
+  "predicted_flood_event": 0,
+  "predicted_probability": 0.007644886,
+  "actual_test_label": 0,
+  "canonical_record": "{\"predicted_flood_event\":0,\"predicted_probability\":0.007644886,\"record_id\":\"FLOOD-TEST-000001\"}",
+  "sha256_hash": "34f984252557e3138d8171f4f409a8b52f07236b5ef39473aa875f7252a6342c",
+  "contract_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "rpc_url": "http://127.0.0.1:8545",
+  "transaction_hash": "021a71a32bda2f2340ff8c4444a37eab98594dfeeb2715988ae524bee60dc4b6",
+  "block_number": 3,
+  "gas_used": 117507,
+  "stored_hash": "34f984252557e3138d8171f4f409a8b52f07236b5ef39473aa875f7252a6342c",
+  "stored_record_id": "FLOOD-TEST-000001",
+  "stored_prediction": 0,
+  "block_timestamp": 1789388601,
+  "submitted_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "hash_matches": true,
+  "record_id_matches": true,
+  "prediction_matches": true,
+  "verification_passed": true
+}

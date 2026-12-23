@@ -1,0 +1,14 @@
+{
+  "model": "XGBoost",
+  "n_estimators": 300,
+  "max_depth": 6,
+  "learning_rate": 0.05,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "objective": "binary:logistic",
+  "eval_metric": "logloss",
+  "random_state": 20260903,
+  "selected_threshold": 0.1,
+  "threshold_selection_metric": "F2",
+  "threshold_selection_dataset": "validation"
+}
